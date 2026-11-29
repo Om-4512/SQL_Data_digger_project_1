@@ -74,7 +74,7 @@ update products set Stock = 0 where product_id= 4;
 
 DELETE FROM products WHERE Stock = 0;
 
-SELECT * FROM products WHERE Price BETWEEN 500 AND 2000;
+SELECT * FROM products WHERE Price BETWEEN 1000 AND 1500;
 
 SELECT MAX(Price) AS Most_Expensive, MIN(Price) AS Cheapest FROM products;
 
