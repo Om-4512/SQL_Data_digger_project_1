@@ -24,7 +24,7 @@ Below is a step-by-step breakdown of the SQL queries executed in `Data Digger pr
 * **Fetch All Customers (`SELECT * FROM Customers;`)**
   * Displays the initial 5 customers inserted into the database (Alice, om, Rishit, Shlok, and Parth).
   
-  ![All Customers Output](SS1.png)
+  ![All Customers Output](111.png)
 
 * **Update & Delete Records**
   * Updated **Rishit's** address (`CustomerID = 3`) to `'7 newbold st, Chennai'`.
