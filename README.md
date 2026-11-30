@@ -36,7 +36,8 @@ SELECT * FROM Customers
 WHERE Name = 'Alice';
 ```
 **Output:**
-![Customer Alice](112.png)
+![Customer Alice](![Uploading SS1.png…]()
+)
 
 ---
 
