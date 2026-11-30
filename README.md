@@ -25,7 +25,7 @@ Below are the executed SQL queries along with their corresponding MySQL Workbenc
 SELECT * FROM Customers;
 ```
 **Output:**
-![All Customers](111.png)
+![All Customers]("C:\Users\omkum\Downloads\Sql SS\SS12.jpeg")
 
 ---
 
