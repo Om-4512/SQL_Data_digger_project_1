@@ -76,7 +76,7 @@ Below is a step-by-step breakdown of the SQL queries executed in `Data Digger pr
 * **Inventory Updates & Price Range Filtering**
   * Updated **Mouse** (`product_ID = 2`) price from `500.00` to `1100.00`.
   * Set **Monitor** (`product_ID = 4`) stock to `0` and removed out-of-stock items (`DELETE FROM products WHERE Stock = 0;`).
-  * Filtered mid-range products priced between `500` and `2000` (`BETWEEN 500 AND 2000`), returning **Mouse** (`1100.00`) and **Keyboard** (`1200.00`).
+  * Filtered mid-range products priced between `1000` and `1500` (`BETWEEN 1000 AND 1500`), returning **Mouse** (`1100.00`) and **Keyboard** (`1200.00`).
   
   ![Products Price Range Output](118.png)
 
